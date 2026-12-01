@@ -1,0 +1,95 @@
+{
+  "axe": {
+    "pages_x_themes": 21,
+    "violations": 0,
+    "detail": {}
+  },
+  "consent": {
+    "scenarios": {
+      "no_choice": {
+        "pixels": [],
+        "default_all_denied": true,
+        "gpc_notice_visible": null,
+        "signals": "default: all denied"
+      },
+      "accept": {
+        "pixels": [
+          "ads",
+          "analytics"
+        ],
+        "default_all_denied": true,
+        "gpc_notice_visible": null,
+        "signals": {
+          "ad_storage": "granted",
+          "ad_user_data": "granted",
+          "ad_personalization": "granted",
+          "analytics_storage": "granted"
+        }
+      },
+      "reject": {
+        "pixels": [],
+        "default_all_denied": true,
+        "gpc_notice_visible": null,
+        "signals": {
+          "ad_storage": "denied",
+          "ad_user_data": "denied",
+          "ad_personalization": "denied",
+          "analytics_storage": "denied"
+        }
+      },
+      "gpc_accept": {
+        "pixels": [
+          "analytics"
+        ],
+        "default_all_denied": true,
+        "gpc_notice_visible": true,
+        "signals": {
+          "ad_storage": "denied",
+          "ad_user_data": "denied",
+          "ad_personalization": "denied",
+          "analytics_storage": "granted"
+        }
+      }
+    },
+    "passed": 4,
+    "total": 4
+  },
+  "form_client_validation": {
+    "summary_visible": true,
+    "focus_on_summary": true,
+    "invalid_fields": 5,
+    "focus_obscured_by_banner": 0
+  },
+  "jsonld": {
+    "/demo/ceiba/": {
+      "type": "LegalService",
+      "missing": [],
+      "demo_in_name": true
+    },
+    "/demo/yaque/": {
+      "type": "RoofingContractor",
+      "missing": [],
+      "demo_in_name": true
+    }
+  },
+  "attorney_ads": {
+    "en": {
+      "banned_found": [],
+      "required_missing": []
+    },
+    "es": {
+      "banned_found": [],
+      "required_missing": []
+    }
+  },
+  "intake_api_tests": {
+    "passed": 6,
+    "total": 6
+  },
+  "summary": {
+    "axe": 0,
+    "consent": "4/4",
+    "intake": "6/6",
+    "ads_rules": "10/10"
+  }
+}

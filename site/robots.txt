@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demo/
+
+Sitemap: https://pp20-web-blindada.vercel.app/sitemap.xml

@@ -20,6 +20,11 @@ Servicio: https://pp20-web-blindada.vercel.app/es/ · demo despacho: https://pp2
 | API del formulario (Node: validación, campo trampa, 405, límite por IP, borradores sin promesas) | 6/6 |
 | Reglas de publicidad de abogados (avisos requeridos y palabras prohibidas, EN y ES) | 10/10 |
 | Datos estructurados (LegalService, RoofingContractor) | completos |
+| Formulario en producción (envío real a `/api/intake`) | pendiente de aprobación ✓ · inválido 400 · GET 405 |
+| Lighthouse móvil, página del servicio | 100 · 100 · 100 · 100 ([docs/lighthouse](docs/lighthouse)) |
+| Lighthouse móvil, sitios demo | rendimiento, accesibilidad y buenas prácticas 100; SEO 66 a propósito (las demos llevan `noindex`) |
+
+![Formulario enviado: confirmación y borrador pendiente de aprobación](docs/capturas/formulario-enviado.png)
 
 ## Cómo funciona la privacidad
 1. Al cargar: `consent default` con todo **denegado** (analytics, ad_storage, ad_user_data, ad_personalization).

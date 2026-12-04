@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does a bilingual website for a Hispanic law office or contractor cost?", "a": "Setup is $600 to $1,200 depending on pages and languages, plus a care plan of $149 a month."},
+    {"q": "How long does it take to build and deliver the website?", "a": "Delivery takes 2 to 3 weeks."},
+    {"q": "What does the $149 a month website care plan include?", "a": "Accessibility and security monitoring, updates and small changes."},
+    {"q": "Does the website load Google Analytics or ad pixels before a visitor consents?", "a": "No. It uses Consent Mode v2 and respects the GPC signal, so no analytics or ads load until the visitor decides."},
+    {"q": "Will my law firm website follow the attorney advertising rules of my state?", "a": "Rules vary by state, so the checklist is reviewed with the responsible attorney before launch; this is not legal advice. It covers the responsible attorney, required notices, no promised outcomes and no use of notario."},
+    {"q": "Is the Spanish version of the site machine translated?", "a": "No. The Spanish is written by a native speaker, not machine translation, with the same information in both languages."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta una web bilingüe para un despacho de abogados o un contratista hispano?", "a": "El montaje cuesta de $600 a $1,200 según páginas e idiomas, más un plan de cuidado de $149 al mes."},
+    {"q": "¿Cuánto tarda la entrega de la web?", "a": "La entrega tarda de 2 a 3 semanas."},
+    {"q": "¿Qué incluye el plan de cuidado web de $149 al mes?", "a": "Monitoreo de accesibilidad y seguridad, actualizaciones y cambios menores."},
+    {"q": "¿La web carga Google Analytics o píxeles de anuncios antes de que el visitante dé su consentimiento?", "a": "No. Usa Consent Mode v2 y respeta la señal GPC, así que no hay analítica ni publicidad hasta que el visitante decide."},
+    {"q": "¿La web de mi despacho seguirá las reglas de publicidad de abogados de mi estado?", "a": "Las reglas varían por estado, así que la lista de control se revisa con el abogado responsable antes de publicar; no es asesoría legal. Cubre abogado responsable, avisos requeridos, nada de prometer resultados ni usar «notario»."},
+    {"q": "¿La versión en español de la web es traducción automática?", "a": "No. El español lo escribe un hablante nativo, no es traducción automática, y tiene la misma información en ambos idiomas."}
+  ]
+}

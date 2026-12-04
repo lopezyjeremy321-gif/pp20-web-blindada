@@ -1,0 +1,22 @@
+{
+ "nodos": [
+  {
+   "@type": "Service",
+   "name": "Bilingual websites for Hispanic law offices",
+   "description": "Demo case: accessible (WCAG 2.2 AA), private, bilingual websites for immigration and injury attorneys and contractors. From $600 setup. See a demo.",
+   "url": "https://pp20-web-blindada.vercel.app/",
+   "serviceType": "Bilingual websites for Hispanic law offices",
+   "areaServed": "Remote",
+   "offers": {
+    "@type": "Offer",
+    "price": "600",
+    "priceCurrency": "USD",
+    "description": "From US$600 setup, as published on the page",
+    "url": "https://pp20-web-blindada.vercel.app/"
+   }
+  }
+ ],
+ "rutas": [
+  "/"
+ ]
+}

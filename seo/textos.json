@@ -1,26 +1,26 @@
 {
   "/": {
-    "title": "Bilingual websites for Hispanic law offices and contractors",
-    "description": "Demo case: accessible (WCAG 2.2 AA), private and bilingual websites for immigration and injury attorneys and contractors. From $600 setup, $149/month care."
+    "title": "Bilingual websites for Hispanic law offices | Jeiperd",
+    "description": "Demo case: accessible (WCAG 2.2 AA), private, bilingual websites for immigration and injury attorneys and contractors. From $600 setup. See a demo."
   },
   "/es/": {
-    "title": "Webs bilingües para despachos y contratistas hispanos",
-    "description": "Caso demo: webs accesibles (WCAG 2.2 AA), privadas y bilingües para abogados de inmigración y lesiones y contratistas. Desde $600 de montaje y $149/mes."
+    "title": "Webs bilingües para despachos hispanos | Jeiperd",
+    "description": "Caso demo: webs accesibles (WCAG 2.2 AA), privadas y bilingües para abogados de inmigración y lesiones y contratistas. Desde $600. Mira una demo."
   },
   "/accessibility/": {
-    "title": "Accessibility statement · Web blindada demo sites (WCAG 2.2)",
+    "title": "Accessibility statement, Web blindada demos | Jeiperd",
     "description": "Accessibility statement for the Web blindada demo sites: WCAG 2.2 AA target, tested with axe-core, keyboard only and 200% zoom. Report a barrier to us."
   },
   "/es/accesibilidad/": {
-    "title": "Declaración de accesibilidad · sitios demo Web blindada",
+    "title": "Declaración de accesibilidad, demos Web blindada",
     "description": "Declaración de accesibilidad de los sitios demo de Web blindada: objetivo WCAG 2.2 AA, probado con axe-core, solo teclado y zoom al 200 %. Avísenos."
   },
   "/privacy/": {
-    "title": "Privacy notice · Web blindada demo sites (Consent Mode v2)",
+    "title": "Privacy notice, Web blindada demo sites | Jeiperd",
     "description": "Privacy notice for the demo sites: no Google or third parties, own pixel only with consent, GPC honored, and a form that stores nothing. Change choices."
   },
   "/es/privacidad/": {
-    "title": "Aviso de privacidad · sitios demo Web blindada",
+    "title": "Aviso de privacidad, sitios demo Web blindada | Jeiperd",
     "description": "Aviso de privacidad de los sitios demo: sin Google ni terceros, píxel propio solo con su permiso, señal GPC respetada y un formulario que no guarda datos."
   }
 }

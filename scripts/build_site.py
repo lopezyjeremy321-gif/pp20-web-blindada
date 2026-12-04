@@ -41,7 +41,7 @@ def page(lang, brand, path, alt, title, desc, body, *, noindex=False, consent=Fa
 # ───────── Despacho de inmigración (demo) ─────────
 CEIBA = {
     "en": {"title": "Ceiba Immigration Law (demo) · Houston immigration attorney", "desc": "Demo site of a fictional bilingual immigration law office in Houston.",
-           "kicker": "Immigration law · Houston, Texas", "h1": "Immigration help in <em>your language</em>, from a licensed attorney.",
+           "kicker": "Immigration law · Houston, Texas", "h1": "Immigration help in your language, from a licensed attorney.",
            "lede": "Asylum, family petitions, DACA renewals, work visas and removal defense. Consultations in English and Spanish, in person or by video.",
            "facts": ["Responsible attorney: Lucía Ceballos (fictional), licensed in Texas", "Office hours Monday–Friday, 9 am–6 pm", "We answer every inquiry within one business day"],
            "cta": "Request a consultation", "call": "Call (713) 555-0142", "areas": "Practice areas",
@@ -51,7 +51,7 @@ CEIBA = {
            "form_h": "Request a consultation", "office": "Office", "addr": "1200 Example Street, Suite 300, Houston, TX 77002 (fictional address)",
            "foot": "Attorney advertising. Responsible attorney: Lucía Ceballos (fictional), licensed in Texas. Prior results do not guarantee a similar outcome. Contacting us does not create an attorney-client relationship. Not certified by the Texas Board of Legal Specialization. We are not notarios: only licensed attorneys can give legal advice."},
     "es": {"title": "Ceiba Immigration Law (demo) · abogada de inmigración en Houston", "desc": "Sitio demo de un despacho ficticio de inmigración bilingüe en Houston.",
-           "kicker": "Derecho migratorio · Houston, Texas", "h1": "Ayuda migratoria en <em>su idioma</em>, con una abogada con licencia.",
+           "kicker": "Derecho migratorio · Houston, Texas", "h1": "Ayuda migratoria en su idioma, con una abogada con licencia.",
            "lede": "Asilo, peticiones familiares, renovaciones de DACA, visas de trabajo y defensa contra deportación. Consultas en español e inglés, en persona o por video.",
            "facts": ["Abogada responsable: Lucía Ceballos (ficticia), con licencia en Texas", "Horario de lunes a viernes, de 9 a 18 h", "Respondemos cada consulta en un día hábil"],
            "cta": "Pedir una consulta", "call": "Llamar al (713) 555-0142", "areas": "Áreas de práctica",
@@ -120,7 +120,7 @@ def demo_site(brand, data, lang, mark, name):
     tel = t["call"].split()[-2] + t["call"].split()[-1] if brand else ""
     facts = "".join(f"<li>{escape(f)}</li>" for f in t["facts"])
     items = "".join(f'<li class="card"><h3>{escape(a)}</h3><p>{escape(b)}</p></li>' for a, b in t["items"])
-    body = (f'<div class="band"><div class="wrap hero"><div><p class="kicker">{escape(t["kicker"])}</p><h1>{t["h1"]}</h1><p>{escape(t["lede"])}</p>'
+    body = (f'<div class="band"><div class="wrap hero"><div><h1>{t["h1"]}</h1><p class="kicker">{escape(t["kicker"])}</p><p>{escape(t["lede"])}</p>'
             f'<div class="actions"><a class="btn" href="#consulta">{escape(t["cta"])}</a><a class="btn ghost" href="tel:+1{tel.replace("(", "").replace(")", "").replace("-", "")}">{escape(t["call"])}</a></div></div>'
             f'<ul class="facts">{facts}</ul></div></div>'
             f'<div class="wrap"><section aria-labelledby="areas"><h2 id="areas">{escape(t["areas"])}</h2><ul class="cards">{items}</ul></section>'
@@ -149,19 +149,19 @@ def case(lang):
     met = "".join(f'<li class="card"><p class="price">{escape(str(a))}</p><p>{escape(b)}</p></li>' for a, b in metrics)
     inc = ([("Accesible (WCAG 2.2 AA)", "Probado con axe y con teclado; declaración de accesibilidad incluida."),
             ("Privacidad que se respeta", "Consentimiento con Consent Mode v2 y señal GPC: sin analítica ni publicidad hasta que el visitante decide."),
-            ("Bilingüe de verdad", "Español escrito por hablante nativo, no traducción automática; misma información en ambos idiomas."),
+            ("Bilingüe sin traducción automática", "Español escrito por hablante nativo, no traducción automática; misma información en ambos idiomas."),
             ("Formulario con aprobación", "Validación en el servidor, campo trampa contra bots, sin CAPTCHA; la respuesta la aprueba una persona."),
             ("Reglas del colegio de abogados", "Abogado responsable, avisos requeridos, nada de prometer resultados ni usar «notario»."),
             ("Datos estructurados y perfil de Google", "LegalService / RoofingContractor y guía del perfil de Google como complemento.")] if es else
            [("Accessible (WCAG 2.2 AA)", "Tested with axe and by keyboard; accessibility statement included."),
             ("Privacy that is respected", "Consent Mode v2 consent and the GPC signal: no analytics or ads until the visitor decides."),
-            ("Truly bilingual", "Spanish written by a native speaker, not machine translation; same information in both languages."),
+            ("Bilingual without machine translation", "Spanish written by a native speaker, not machine translation; same information in both languages."),
             ("Form with approval", "Server-side validation, bot trap field, no CAPTCHA; a person approves the reply."),
             ("Bar advertising rules", "Responsible attorney, required notices, no promised outcomes, no \"notario\"."),
             ("Structured data and Google profile", "LegalService / RoofingContractor markup and a Google Business Profile guide as a complement.")])
     cards = "".join(f'<li class="card"><h3>{escape(a)}</h3><p>{escape(b)}</p></li>' for a, b in inc)
-    body = (f'<div class="band"><div class="wrap hero"><div><p class="kicker">{"Webs para despachos y contratistas hispanos en EE. UU." if es else "Websites for Hispanic law offices and contractors in the US"}</p>'
-            f'<h1>{"Una web <em>blindada</em>: accesible, privada y bilingüe." if es else "A <em>shielded</em> website: accessible, private and bilingual."}</h1>'
+    body = (f'<div class="band"><div class="wrap hero"><div>'
+            f'<h1>{"Webs bilingües para despachos y contratistas hispanos en EE. UU.: accesibles y privadas" if es else "Bilingual websites for Hispanic law offices and contractors in the US: accessible and private"}</h1>'
             f'<p>{"Para abogados de inmigración y lesiones, y para contratistas que atienden a clientes en español. Cumple WCAG 2.2 AA, respeta la privacidad del visitante y sigue las reglas de publicidad del colegio de abogados." if es else "For immigration and injury attorneys, and for contractors serving Spanish-speaking clients. Meets WCAG 2.2 AA, respects visitor privacy and follows bar advertising rules."}</p>'
             f'<div class="actions"><a class="btn" href="/demo/ceiba/{"es/" if es else ""}">{"Ver demo: despacho" if es else "See demo: law office"}</a><a class="btn ghost" href="/demo/yaque/{"es/" if es else ""}">{"Ver demo: techos" if es else "See demo: roofing"}</a></div></div>'
             f'<ul class="facts"><li>{"Desde $600 de montaje" if es else "From $600 setup"}</li><li>{"Plan de cuidado: $149/mes" if es else "Care plan: $149/month"}</li><li>{"Entrega en 2–3 semanas" if es else "Delivered in 2–3 weeks"}</li></ul></div></div>'
@@ -170,7 +170,7 @@ def case(lang):
             f'<p class="notice">{"Las cifras salen de pruebas automáticas sobre los dos sitios demo (verificacion/resultados.json). Las reglas de publicidad varían por estado: la lista de control se revisa con el abogado responsable antes de publicar; no es asesoría legal." if es else "Figures come from automated tests on both demo sites (verificacion/resultados.json). Advertising rules vary by state: the checklist is reviewed with the responsible attorney before launch; this is not legal advice."}</p></section>'
             f'<section aria-labelledby="pr"><h2 id="pr">{"Precio" if es else "Pricing"}</h2><ul class="cards"><li class="card"><h3>{"Montaje" if es else "Setup"}</h3><p class="price">$600–1,200</p><p>{"Según páginas e idiomas." if es else "Depends on pages and languages."}</p></li>'
             f'<li class="card"><h3>{"Plan de cuidado" if es else "Care plan"}</h3><p class="price">$149/{"mes" if es else "mo"}</p><p>{"Monitoreo de accesibilidad y seguridad, actualizaciones y cambios menores." if es else "Accessibility and security monitoring, updates and small changes."}</p></li></ul>'
-            f'<p><a class="btn" href="{CAL}">{"Agenda 15 minutos" if es else "Book 15 minutes"}</a></p></section></div>')
+            f'<p><a class="btn ghost" href="{CAL}">{"Agenda 15 minutos" if es else "Book 15 minutes"}</a></p></section></div>')
     path, alt = ("/es/", "/") if es else ("/", "/es/")
     html = page(lang, "jl", path, alt, "Web blindada para despachos y contratistas hispanos" if es else "Shielded websites for Hispanic law offices and contractors",
                 "Webs accesibles, privadas y bilingües, con reglas de publicidad de abogados." if es else "Accessible, private, bilingual websites that follow attorney advertising rules.",

@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does a bilingual website for a Hispanic law office or contractor cost?", "a": "Setup is $600 to $1,200 depending on pages and languages, plus a care plan of $149 a month."},
-    {"q": "How long does it take to build and deliver the website?", "a": "Delivery takes 2 to 3 weeks."},
-    {"q": "What does the $149 a month website care plan include?", "a": "Accessibility and security monitoring, updates and small changes."},
-    {"q": "Does the website load Google Analytics or ad pixels before a visitor consents?", "a": "No. It uses Consent Mode v2 and respects the GPC signal, so no analytics or ads load until the visitor decides."},
-    {"q": "Will my law firm website follow the attorney advertising rules of my state?", "a": "Rules vary by state, so the checklist is reviewed with the responsible attorney before launch; this is not legal advice. It covers the responsible attorney, required notices, no promised outcomes and no use of notario."},
-    {"q": "Is the Spanish version of the site machine translated?", "a": "No. The Spanish is written by a native speaker, not machine translation, with the same information in both languages."}
+    {
+      "q": "How much does a bilingual website for a Hispanic law office or contractor cost?",
+      "a": "Setup is $600 to $1,200 depending on pages and languages, plus a care plan of $149 a month."
+    },
+    {
+      "q": "How long does it take to build and deliver the website?",
+      "a": "Delivery takes 2 to 3 weeks."
+    },
+    {
+      "q": "What does the $149 a month website care plan include?",
+      "a": "Accessibility and security monitoring, updates and small changes."
+    },
+    {
+      "q": "Does the website load Google Analytics or ad pixels before a visitor consents?",
+      "a": "No. It uses Consent Mode v2 and respects the GPC signal, so no analytics or ads load until the visitor decides."
+    },
+    {
+      "q": "Will my law firm website follow the attorney advertising rules of my state?",
+      "a": "Rules vary by state, so the checklist is reviewed with the responsible attorney before launch; this is not legal advice. It covers the responsible attorney, required notices, no promised outcomes and no use of notario."
+    },
+    {
+      "q": "Is the Spanish version of the site machine translated?",
+      "a": "No. The Spanish is written by a native speaker, not machine translation, with the same information in both languages."
+    },
+    {
+      "q": "Who is the shielded website service built for?",
+      "a": "Immigration and personal injury attorneys, and contractors in the US who serve Spanish-speaking clients. The two demos are a law office and a roofing company."
+    },
+    {
+      "q": "What does WCAG 2.2 AA mean for a small law office website?",
+      "a": "WCAG 2.2 AA is the usual accessibility target for websites: readable contrast, full keyboard use, clear labels and errors, and content that works with screen readers. The site is built and tested against it."
+    },
+    {
+      "q": "How is the website's accessibility tested?",
+      "a": "With axe-core in light and dark mode, keyboard-only navigation and 200% zoom. The demo pages showed 0 axe violations, including with the cookie banner open."
+    },
+    {
+      "q": "Does the website come with an accessibility statement?",
+      "a": "Yes. It states the WCAG 2.2 AA target and how it was tested, and offers to provide information another way within two business days if a visitor finds a barrier."
+    },
+    {
+      "q": "What is Google Consent Mode v2 in plain terms?",
+      "a": "It is the way a site tells Google tags what the visitor allowed: analytics, ad storage, ad user data and ad personalization. Here all four start as denied until the visitor decides."
+    },
+    {
+      "q": "What is the Global Privacy Control signal and what does the site do with it?",
+      "a": "GPC is a browser setting that asks sites not to sell or share your data. When it is present, the site always denies the advertising signals and shows a notice; visit measurement still follows the visitor's choice."
+    },
+    {
+      "q": "Are the Accept and Reject buttons on the cookie banner equally visible?",
+      "a": "Yes. Accept and Reject have the same visual weight, and a Choose option lets the visitor decide each purpose separately."
+    },
+    {
+      "q": "Can visitors change their cookie choice after they decide?",
+      "a": "Yes. A Privacy choices link in the footer reopens the preferences, and the privacy page shows the Consent Mode signals the browser is sending now."
+    },
+    {
+      "q": "Does the cookie banner block keyboard users or hide the focused element?",
+      "a": "No. The banner is non-modal and the page scrolls if focus lands under it, following WCAG 2.4.11; across 30 tab presses, focus was hidden 0 times."
+    },
+    {
+      "q": "Which consent scenarios were tested on the demo sites?",
+      "a": "Four: no decision, accept, reject, and GPC plus accept. Real pixels fired none, both, none and measurement only, respectively."
+    },
+    {
+      "q": "Do the demo sites load Google scripts?",
+      "a": "No. The Consent Mode signals are written to the dataLayer as with gtag, but measurement is an own pixel, so the tests can see exactly what is sent in each case."
+    },
+    {
+      "q": "Does the contact form use a CAPTCHA?",
+      "a": "No. CAPTCHAs are a barrier for many users (WCAG 3.3.8), so the form uses a hidden bot-trap field, server-side validation and a per-IP rate limit instead."
+    },
+    {
+      "q": "Does the website send an automatic reply to new leads?",
+      "a": "No. The form prepares a draft reply that waits for a person to approve it; the visitor only sees a confirmation that the message arrived."
+    },
+    {
+      "q": "Why should a person approve replies to a law firm's web inquiries?",
+      "a": "So nothing goes out that promises an outcome or creates expectations the attorney has not reviewed. The draft templates are tested to contain no promises."
+    },
+    {
+      "q": "Does the demo contact form store or log personal data?",
+      "a": "No. The demo form does not store or log data; it validates the inquiry and prepares a draft that a person approves before replying."
+    },
+    {
+      "q": "What fields does the intake form ask for?",
+      "a": "Full name, email, an optional phone, a topic, a short description of up to 1,500 characters and a consent checkbox to be contacted, in English or Spanish."
+    },
+    {
+      "q": "What happens if a visitor fills the form wrong?",
+      "a": "An error summary appears and receives focus, and each field with a problem is marked with a clear message, so screen reader and keyboard users can fix it."
+    },
+    {
+      "q": "Should clients send confidential documents through the website form?",
+      "a": "No. The law office demo warns visitors not to send confidential information and states that contacting the office does not create an attorney-client relationship."
+    },
+    {
+      "q": "What notices does an attorney website usually need to show?",
+      "a": "The checklist includes a responsible attorney, the states of licensure, an attorney advertising label, a prior-results disclaimer when results are mentioned, a no attorney-client relationship notice and the main office location. Not legal advice."
+    },
+    {
+      "q": "Why does the site say we are not notarios?",
+      "a": "In the US a notary public cannot give legal advice, and using notario for a non-lawyer is linked to notario fraud against Spanish speakers. The site makes clear that only licensed attorneys give legal advice."
+    },
+    {
+      "q": "Can my law firm website call me an expert or the best attorney in town?",
+      "a": "The checklist flags expert or specialist without the state's recognized specialization, and unverifiable comparisons like the best. Your state's rules decide; this is not legal advice."
+    },
+    {
+      "q": "Can I put client testimonials on my attorney website?",
+      "a": "Only under your state's conditions and without misleading results, so testimonials are on the human review part of the checklist. This is not legal advice."
+    },
+    {
+      "q": "Can the Spanish page of a law firm say more than the English page?",
+      "a": "No. The checklist requires the same content in both languages, with no extra promises in either one."
+    },
+    {
+      "q": "Do I have to submit my law firm website to the state bar for review?",
+      "a": "Some states have an advertising review process, such as the State Bar of Texas Advertising Review Department, so the checklist says to verify it for your state. This is not legal advice."
+    },
+    {
+      "q": "Which attorney advertising checks are automated and which need a person?",
+      "a": "Required notices and banned words are checked automatically in English and Spanish (10 of 10 in the demo). Testimonials, photos of actors, fee terms, solicitation and archiving need human review."
+    },
+    {
+      "q": "Do I need to keep copies of old versions of my law firm website?",
+      "a": "The checklist includes keeping a copy of each published version for as long as your state requires. Check the period with your state's rules; this is not legal advice."
+    },
+    {
+      "q": "What structured data does the website include?",
+      "a": "LegalService markup for law offices and RoofingContractor markup for roofers, so search engines read the business type, address and phone consistently."
+    },
+    {
+      "q": "Is Google Business Profile setup part of the service?",
+      "a": "A Google Business Profile guide comes as a complement. The owner creates and owns the profile, and Jeremy gets manager access, never ownership."
+    },
+    {
+      "q": "Will you get me reviews for my Google profile?",
+      "a": "Reviews are asked from real clients after the service, never fake, bought or traded for discounts, which Google and the FTC rule on fake reviews prohibit. Replies go in the client's language, approved by the owner."
+    },
+    {
+      "q": "Will this website put my office at the top of Google Maps?",
+      "a": "No position in Maps or search results is promised. The site and profile follow good practices such as consistent name, address and phone, accurate categories and real photos."
+    },
+    {
+      "q": "What does NAP consistency mean for a local business?",
+      "a": "NAP is name, address and phone. Keeping them identical on the website and the Google profile avoids confusing customers and search engines about which business is which."
+    },
+    {
+      "q": "Do attorney advertising rules apply to Google profile posts too?",
+      "a": "Yes, the guide notes that advertising rules also apply to a law firm's profile posts. Check your state's rules; this is not legal advice."
+    },
+    {
+      "q": "What does the roofing contractor demo site include?",
+      "a": "Services for repair, replacement, storm inspection and insurance claims, a free estimate form, a phone number, the license number in the header and the service area."
+    },
+    {
+      "q": "What does the immigration law office demo site include?",
+      "a": "Practice areas, a bilingual consultation request form, office hours, the responsible attorney with state of licensure, the steps of a consultation and the required advertising notices in the footer."
+    },
+    {
+      "q": "Are Ceiba Immigration Law and Techos Yaque Roofing real businesses?",
+      "a": "No. Both are fictional, with 555 phone numbers and invented licenses and addresses. Invented names were chosen so the demos would not resemble real firms in Houston or Orlando."
+    },
+    {
+      "q": "What Lighthouse scores does the site get on mobile?",
+      "a": "The service page scored 100 in all four Lighthouse categories on mobile. The demo sites score 100 in performance, accessibility and best practices, and 66 in SEO on purpose because they are set to noindex."
+    },
+    {
+      "q": "Can the law office and the contractor sites look different if they share a template?",
+      "a": "Yes. One template serves three brands: Libre Bodoni for the law office, Bebas Neue for the roofer and Source Sans 3 for reading in both, each with light and dark mode."
+    },
+    {
+      "q": "What makes the setup price go from $600 to $1,200?",
+      "a": "The number of pages and languages. A small one-language site sits at the low end and a larger bilingual site at the high end."
+    },
+    {
+      "q": "Is the website template code open source?",
+      "a": "Yes. The repository is public under the MIT license, with the build script, tests and the attorney advertising checklist."
+    },
+    {
+      "q": "Does the website give legal advice or replace the attorney's review?",
+      "a": "No. The checklist helps prepare the site, but the responsible attorney reviews and approves everything before launch. Nothing here is legal advice."
+    },
+    {
+      "q": "Can a contractor site help customers document insurance claims?",
+      "a": "The roofing demo offers help documenting insurance claims, storm inspections with a photo report and written estimates, shown as services on the page."
+    },
+    {
+      "q": "How do I start a website project with you?",
+      "a": "Book a 15-minute call from the page, or write to jeremy@jeiperdservices.com or on WhatsApp. Jeremy López works from the Dominican Republic."
+    },
+    {
+      "q": "Should my law firm website mention fees or contingency terms?",
+      "a": "If fees are mentioned, the checklist asks for clear conditions, for example that case costs are separate in contingency cases. Your state's rules decide the details; this is not legal advice."
+    },
+    {
+      "q": "Does the intake form accept HTML or very long messages?",
+      "a": "No. The server rejects messages with HTML and accepts 10 to 1,500 characters; invalid submissions get a 400 error and GET requests a 405."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta una web bilingüe para un despacho de abogados o un contratista hispano?", "a": "El montaje cuesta de $600 a $1,200 según páginas e idiomas, más un plan de cuidado de $149 al mes."},
-    {"q": "¿Cuánto tarda la entrega de la web?", "a": "La entrega tarda de 2 a 3 semanas."},
-    {"q": "¿Qué incluye el plan de cuidado web de $149 al mes?", "a": "Monitoreo de accesibilidad y seguridad, actualizaciones y cambios menores."},
-    {"q": "¿La web carga Google Analytics o píxeles de anuncios antes de que el visitante dé su consentimiento?", "a": "No. Usa Consent Mode v2 y respeta la señal GPC, así que no hay analítica ni publicidad hasta que el visitante decide."},
-    {"q": "¿La web de mi despacho seguirá las reglas de publicidad de abogados de mi estado?", "a": "Las reglas varían por estado, así que la lista de control se revisa con el abogado responsable antes de publicar; no es asesoría legal. Cubre abogado responsable, avisos requeridos, nada de prometer resultados ni usar «notario»."},
-    {"q": "¿La versión en español de la web es traducción automática?", "a": "No. El español lo escribe un hablante nativo, no es traducción automática, y tiene la misma información en ambos idiomas."}
+    {
+      "q": "¿Cuánto cuesta una web bilingüe para un despacho de abogados o un contratista hispano?",
+      "a": "El montaje cuesta de $600 a $1,200 según páginas e idiomas, más un plan de cuidado de $149 al mes."
+    },
+    {
+      "q": "¿Cuánto tarda la entrega de la web?",
+      "a": "La entrega tarda de 2 a 3 semanas."
+    },
+    {
+      "q": "¿Qué incluye el plan de cuidado web de $149 al mes?",
+      "a": "Monitoreo de accesibilidad y seguridad, actualizaciones y cambios menores."
+    },
+    {
+      "q": "¿La web carga Google Analytics o píxeles de anuncios antes de que el visitante dé su consentimiento?",
+      "a": "No. Usa Consent Mode v2 y respeta la señal GPC, así que no hay analítica ni publicidad hasta que el visitante decide."
+    },
+    {
+      "q": "¿La web de mi despacho seguirá las reglas de publicidad de abogados de mi estado?",
+      "a": "Las reglas varían por estado, así que la lista de control se revisa con el abogado responsable antes de publicar; no es asesoría legal. Cubre abogado responsable, avisos requeridos, nada de prometer resultados ni usar «notario»."
+    },
+    {
+      "q": "¿La versión en español de la web es traducción automática?",
+      "a": "No. El español lo escribe un hablante nativo, no es traducción automática, y tiene la misma información en ambos idiomas."
+    },
+    {
+      "q": "¿Para quién está pensado el servicio de web blindada?",
+      "a": "Para abogados de inmigración y de lesiones, y para contratistas en EE. UU. que atienden a clientes en español. Las dos demos son un despacho de abogados y una empresa de techos."
+    },
+    {
+      "q": "¿Qué significa WCAG 2.2 AA para la web de un despacho pequeño?",
+      "a": "WCAG 2.2 AA es el objetivo de accesibilidad habitual para webs: contraste legible, uso completo con teclado, etiquetas y errores claros y contenido que funciona con lector de pantalla. La web se construye y se prueba con ese objetivo."
+    },
+    {
+      "q": "¿Cómo se prueba la accesibilidad de la web?",
+      "a": "Con axe-core en modo claro y oscuro, navegación solo con teclado y zoom al 200 %. Las páginas demo dieron 0 problemas en axe, también con el banner de cookies abierto."
+    },
+    {
+      "q": "¿La web incluye una declaración de accesibilidad?",
+      "a": "Sí. Indica el objetivo WCAG 2.2 AA y cómo se probó, y ofrece dar la información por otra vía en dos días hábiles si un visitante encuentra una barrera."
+    },
+    {
+      "q": "¿Qué es Google Consent Mode v2 en palabras simples?",
+      "a": "Es la forma en que una web le dice a las etiquetas de Google qué permitió el visitante: analítica, almacenamiento de anuncios, datos de usuario y personalización de anuncios. Aquí las cuatro empiezan denegadas hasta que el visitante decide."
+    },
+    {
+      "q": "¿Qué es la señal Global Privacy Control y qué hace la web con ella?",
+      "a": "GPC es un ajuste del navegador que pide no vender ni compartir tus datos. Si llega, la web deniega siempre las señales de publicidad y muestra un aviso; la medición de visitas sigue la elección del visitante."
+    },
+    {
+      "q": "¿Los botones de Aceptar y Rechazar del banner de cookies se ven igual?",
+      "a": "Sí. Aceptar y Rechazar tienen el mismo peso visual, y la opción Elegir permite decidir cada finalidad por separado."
+    },
+    {
+      "q": "¿Los visitantes pueden cambiar su elección de cookies después de decidir?",
+      "a": "Sí. El enlace de opciones de privacidad del pie vuelve a abrir las preferencias, y la página de privacidad muestra las señales de Consent Mode que envía el navegador en ese momento."
+    },
+    {
+      "q": "¿El banner de cookies estorba a quien navega con teclado o tapa el elemento con foco?",
+      "a": "No. El banner no es modal y la página se desplaza si el foco cae debajo, según WCAG 2.4.11; en 30 tabulaciones, el foco quedó tapado 0 veces."
+    },
+    {
+      "q": "¿Qué escenarios de consentimiento se probaron en las webs demo?",
+      "a": "Cuatro: sin decidir, aceptar, rechazar y GPC más aceptar. Los píxeles reales enviados fueron ninguno, ambos, ninguno y solo medición, en ese orden."
+    },
+    {
+      "q": "¿Las webs demo cargan scripts de Google?",
+      "a": "No. Las señales de Consent Mode se escriben en el dataLayer igual que con gtag, pero la medición es un píxel propio, para que las pruebas vean exactamente qué se envía en cada caso."
+    },
+    {
+      "q": "¿El formulario de contacto usa CAPTCHA?",
+      "a": "No. Los CAPTCHA son una barrera para muchas personas (WCAG 3.3.8), así que el formulario usa un campo trampa oculto, validación en el servidor y un límite por IP."
+    },
+    {
+      "q": "¿La web responde automáticamente a los nuevos contactos?",
+      "a": "No. El formulario prepara un borrador de respuesta que espera la aprobación de una persona; el visitante solo ve una confirmación de que el mensaje llegó."
+    },
+    {
+      "q": "¿Por qué una persona debe aprobar las respuestas a las consultas web de un despacho?",
+      "a": "Para que no salga nada que prometa un resultado o cree expectativas sin que el abogado lo haya revisado. Los borradores se prueban para que no contengan promesas."
+    },
+    {
+      "q": "¿El formulario de la demo guarda o registra datos personales?",
+      "a": "No. El formulario de la demo no guarda ni registra datos; valida la consulta y prepara un borrador que una persona aprueba antes de responder."
+    },
+    {
+      "q": "¿Qué campos pide el formulario de captación?",
+      "a": "Nombre completo, correo, teléfono opcional, un tema, una descripción breve de hasta 1.500 caracteres y una casilla de permiso para ser contactado, en inglés o español."
+    },
+    {
+      "q": "¿Qué pasa si un visitante llena mal el formulario?",
+      "a": "Aparece un resumen de errores que recibe el foco, y cada campo con problema queda marcado con un mensaje claro, para que quien usa lector de pantalla o teclado pueda corregirlo."
+    },
+    {
+      "q": "¿Los clientes deberían enviar documentos confidenciales por el formulario de la web?",
+      "a": "No. La demo del despacho avisa que no se envíe información confidencial y aclara que contactar no crea una relación abogado-cliente."
+    },
+    {
+      "q": "¿Qué avisos suele necesitar la web de un abogado?",
+      "a": "La lista incluye abogado responsable, estados donde tiene licencia, la etiqueta de publicidad de abogados, aviso sobre resultados anteriores si se mencionan, aviso de que contactar no crea relación abogado-cliente y la oficina principal. No es asesoría legal."
+    },
+    {
+      "q": "¿Por qué la web dice que no somos notarios?",
+      "a": "En EE. UU. un notary public no puede dar asesoría legal, y usar «notario» para alguien que no es abogado se asocia al fraude de notarios contra hispanohablantes. La web aclara que solo los abogados con licencia asesoran."
+    },
+    {
+      "q": "¿La web de mi despacho puede llamarme experto o el mejor abogado de la ciudad?",
+      "a": "La lista marca «experto» o «especialista» sin la especialización reconocida por el estado, y comparaciones no verificables como «los mejores». Deciden las reglas de tu estado; no es asesoría legal."
+    },
+    {
+      "q": "¿Puedo poner testimonios de clientes en la web de mi despacho?",
+      "a": "Solo con las condiciones de tu estado y sin resultados engañosos, por eso los testimonios están en la parte de revisión humana de la lista. No es asesoría legal."
+    },
+    {
+      "q": "¿La página en español de un despacho puede decir más que la página en inglés?",
+      "a": "No. La lista exige el mismo contenido en ambos idiomas, sin promesas de más en ninguno."
+    },
+    {
+      "q": "¿Tengo que presentar la web de mi despacho al colegio de abogados para revisión?",
+      "a": "Algunos estados tienen un proceso de revisión de publicidad, como el Advertising Review Department del State Bar of Texas, así que la lista indica verificarlo en tu estado. No es asesoría legal."
+    },
+    {
+      "q": "¿Qué revisiones de publicidad de abogados son automáticas y cuáles necesitan a una persona?",
+      "a": "Los avisos requeridos y las palabras prohibidas se revisan solos en inglés y español (10 de 10 en la demo). Testimonios, fotos de actores, honorarios, solicitación y archivo de versiones necesitan revisión humana."
+    },
+    {
+      "q": "¿Debo guardar copias de las versiones anteriores de la web de mi despacho?",
+      "a": "La lista incluye guardar copia de cada versión publicada el tiempo que exija tu estado. Revisa el plazo en las reglas de tu estado; no es asesoría legal."
+    },
+    {
+      "q": "¿Qué datos estructurados incluye la web?",
+      "a": "Marcado LegalService para despachos y RoofingContractor para techadores, para que los buscadores lean de forma uniforme el tipo de negocio, la dirección y el teléfono."
+    },
+    {
+      "q": "¿La configuración del perfil de Google Business está incluida en el servicio?",
+      "a": "Se incluye una guía del perfil de Google como complemento. El dueño crea el perfil y es su propietario, y Jeremy recibe acceso de administrador, nunca de propietario."
+    },
+    {
+      "q": "¿Me consigues reseñas para mi perfil de Google?",
+      "a": "Las reseñas se piden a clientes reales después del servicio, nunca falsas, compradas ni a cambio de descuentos, algo que prohíben Google y la regla de la FTC sobre reseñas falsas. Las respuestas van en el idioma del cliente, aprobadas por el dueño."
+    },
+    {
+      "q": "¿Esta web pondrá mi oficina arriba en Google Maps?",
+      "a": "No se promete ningún puesto en Maps ni en los resultados. La web y el perfil siguen buenas prácticas, como nombre, dirección y teléfono uniformes, categorías precisas y fotos reales."
+    },
+    {
+      "q": "¿Qué significa tener el NAP uniforme en un negocio local?",
+      "a": "NAP es nombre, dirección y teléfono. Mantenerlos idénticos en la web y en el perfil de Google evita confundir a clientes y buscadores sobre qué negocio es cuál."
+    },
+    {
+      "q": "¿Las reglas de publicidad de abogados también aplican a las publicaciones del perfil de Google?",
+      "a": "Sí, la guía indica que las reglas de publicidad también aplican a las publicaciones del perfil de un despacho. Revisa las reglas de tu estado; no es asesoría legal."
+    },
+    {
+      "q": "¿Qué incluye la web demo para contratistas de techos?",
+      "a": "Servicios de reparación, cambio de techo, inspección por tormenta y reclamos al seguro, un formulario de presupuesto gratis, teléfono, el número de licencia en la cabecera y el área de servicio."
+    },
+    {
+      "q": "¿Qué incluye la web demo del despacho de inmigración?",
+      "a": "Áreas de práctica, un formulario bilingüe para pedir consulta, horario, el abogado responsable con su estado de licencia, los pasos de una consulta y los avisos de publicidad requeridos en el pie."
+    },
+    {
+      "q": "¿Ceiba Immigration Law y Techos Yaque Roofing son negocios reales?",
+      "a": "No. Ambos son ficticios, con teléfonos 555 y licencias y direcciones inventadas. Se eligieron nombres inventados para que las demos no se parezcan a negocios reales de Houston u Orlando."
+    },
+    {
+      "q": "¿Qué puntuación de Lighthouse saca la web en móvil?",
+      "a": "La página del servicio sacó 100 en las cuatro categorías de Lighthouse en móvil. Las demos sacan 100 en rendimiento, accesibilidad y buenas prácticas, y 66 en SEO a propósito porque llevan noindex."
+    },
+    {
+      "q": "¿Las webs del despacho y del contratista pueden verse distintas si comparten plantilla?",
+      "a": "Sí. Una plantilla sirve a tres marcas: Libre Bodoni para el despacho, Bebas Neue para los techos y Source Sans 3 para leer en ambos, cada una con modo claro y oscuro."
+    },
+    {
+      "q": "¿Qué hace que el montaje cueste de $600 a $1,200?",
+      "a": "El número de páginas e idiomas. Una web pequeña en un idioma queda en la parte baja y una web bilingüe más grande en la parte alta."
+    },
+    {
+      "q": "¿El código de la plantilla web es de código abierto?",
+      "a": "Sí. El repositorio es público con licencia MIT, con el script de construcción, las pruebas y la lista de publicidad de abogados."
+    },
+    {
+      "q": "¿La web da asesoría legal o sustituye la revisión del abogado?",
+      "a": "No. La lista ayuda a preparar la web, pero el abogado responsable revisa y aprueba todo antes de publicar. Nada de esto es asesoría legal."
+    },
+    {
+      "q": "¿La web de un contratista puede ayudar a documentar reclamos al seguro?",
+      "a": "La demo de techos ofrece ayuda para documentar reclamos al seguro, inspecciones por tormenta con informe de fotos y presupuestos por escrito, como servicios en la página."
+    },
+    {
+      "q": "¿Cómo empiezo un proyecto web contigo?",
+      "a": "Reserva una llamada de 15 minutos desde la página, o escribe a jeremy@jeiperdservices.com o por WhatsApp. Jeremy López trabaja desde República Dominicana."
+    },
+    {
+      "q": "¿La web de mi despacho debería mencionar honorarios o pactos de cuota litis?",
+      "a": "Si se mencionan honorarios, la lista pide condiciones claras, por ejemplo que los gastos van aparte en casos de contingencia. Los detalles dependen de las reglas de tu estado; no es asesoría legal."
+    },
+    {
+      "q": "¿El formulario de captación acepta HTML o mensajes muy largos?",
+      "a": "No. El servidor rechaza los mensajes con HTML y acepta de 10 a 1.500 caracteres; los envíos inválidos reciben error 400 y las peticiones GET un 405."
+    }
   ]
 }
